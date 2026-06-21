@@ -1,0 +1,32 @@
+name: recipe_app
+description: Aplikasi Resep Makanan Interaktif
+publish_to: 'none' # Menandakan ini bukan package untuk dipublish
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Menggunakan SDK Dart terbaru (Flutter 3.x)
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Ikon bawaan Apple/Cupertino
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Linter standar dari Flutter untuk merapikan kode
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Perhatikan spasinya!
+  # 'assets:' berjarak 2 spasi dari kiri
+  assets:
+    # tanda '-' berjarak 4 spasi dari kiri
+    - assets/
+    - assets/logo.png
